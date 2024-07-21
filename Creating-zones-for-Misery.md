@@ -11,17 +11,17 @@ First thing first you will need to place a trigger down.
 The trigger should have the following Activation field:
 
 **Type:** `NONE`
-**Activation: ** `Any Player`
-**Activation Type: ** `Present`
+**Activation:** `Any Player`
+**Activation Type:** `Present`
 **Repeatable:** `Yes`
 
 **Condition: **
 ` (vehicle player) in thislist;`
 
-**On Activation: **
-`MiseryinVehiclerepairarea = true; `
+**On Activation:**
+`MiseryinVehiclerepairarea = true;`
 
-**On Deactivation: **
+**On Deactivation:**
 `MiseryinVehiclerepairarea = false; `
 
 It is the **SAME** process for the other zones / areas... You just need to make sure you use the proper variables...
