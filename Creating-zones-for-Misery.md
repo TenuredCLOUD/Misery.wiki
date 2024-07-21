@@ -26,7 +26,7 @@ The trigger should have the following Activation field:
 
 It is the **SAME** process for the other zones / areas... You just need to make sure you use the proper variables...
 
-## If you want to have a similar effect using a LOGIC placement, simply do this in it's init box:
+### If you want to have a similar effect using a LOGIC placement, simply do this in its init box:
 
 `[getPosATL this, "AREA:", [125, 125, 0, false], "ACT:", ["ANYPLAYER", "PRESENT", true], "STATE:", ["(vehicle player) in thislist", "MiseryinVehiclerepairarea = true;", "MiseryinVehiclerepairarea = false;"]] call CBA_fnc_createTrigger;`
 
@@ -50,10 +50,10 @@ you can modify this code block depending on what you want, also, peek the CBA_fn
 
 ### Radiation zone variable:
 
-`MiseryinRadZone = true; `
-`MiseryinRadZone = false; `
+`MiseryinRadZone = true; ` //Inside zone
+`MiseryinRadZone = false; ` //Outside zone
 
-Psyfield zone variable:
+### Psyfield zone variable:
 
 
 
