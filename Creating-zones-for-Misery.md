@@ -15,7 +15,7 @@ The trigger should have the following Activation field:
 **Activation Type:** `Present`
 **Repeatable:** `Yes`
 
-**Condition: **
+**Condition:**
 ` (vehicle player) in thislist;`
 
 **On Activation:**
