@@ -30,6 +30,14 @@ It is the **SAME** process for the other zones / areas... You just need to make 
 
 `[getPosATL this, "AREA:", [125, 125, 0, false], "ACT:", ["ANYPLAYER", "PRESENT", true], "STATE:", ["(vehicle player) in thislist", "MiseryinVehiclerepairarea = true;", "MiseryinVehiclerepairarea = false;"]] call CBA_fnc_createTrigger;`
 
+For Sides for a LOGIC you can use:
+`"ANYPLAYER"` //Any player
+`"ANY"` //Anyone
+`"WEST"` //BLUFOR
+`"EAST"` //OPFOR
+`"CIV"` //CIVILIAN
+`"GUER"` //INDEPENDANT
+
 you can modify this code block depending on what you want, also, peek the CBA_fnc_createTrigger documentation if needed:
 [CBA_fnc_createTrigger](https://cbateam.github.io/CBA_A3/docs/files/common/fnc_createTrigger-sqf.html)
 
@@ -55,5 +63,15 @@ you can modify this code block depending on what you want, also, peek the CBA_fn
 
 ### Psyfield zone variable:
 
+`MiseryinPsyfield = true;` //Inside zone
+`MiseryinPsyfield = false;` //Outside zone
 
+### Safezone variable and Snippet:
 
+`MiseryinSafezonearea = true; '\z\misery\addons\framework\scripts\Modules\SafeZone\Safezonestart.sqf' remoteExec ['execVM', thislist];` //Inside Zone
+`MiseryinSafezonearea = false;` //Outside zone
+
+### Killzone Snippet:
+
+`{_x setdammage 1;} forEach (thisList);` //Kill All
+`{deleteVehicle _x} forEach (thisList);` //Delete All
