@@ -1,6 +1,6 @@
 # Trigger creation
 
-Since the move away from older Eden modules it is now up to the scenario designer to work in their own logics...
+Since the move away from older Eden modules (for some features) it is now up to the scenario designer to work in their own logics...
 
 The previous builds logics still indeed exist; however, they need to be manually built inside the editor, don't worry though, this is a simple process, and I will walk you through how to incorporate the old logics into any scenario / map you want. 
 
