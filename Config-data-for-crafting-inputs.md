@@ -1,4 +1,4 @@
-# description.ext format
+# Crafting description.ext format
 
 
 `class CfgMisery_CraftingData {
