@@ -1,7 +1,7 @@
 # description.ext format
 
-`
-class CfgMisery_CraftingData {
+
+`class CfgMisery_CraftingData {
     class misery_woodplank {
         requiredItems[] = {{"misery_electricHandsaw", 1, 0}, {"misery_woodenlog", 1, 1}}; // itemName, count, remove on craft
         craftingTime = 25;
