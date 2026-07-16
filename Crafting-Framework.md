@@ -2,7 +2,7 @@ The Crafting framework can be enabled by utilizing the `CfgMisery_CraftingData` 
 
 Example of Crafting config structure:
 
-``sqf
+``
 class CfgMisery_CraftingData {
     class misery_woodplank { // Item to be crafted
         requiredItems[] = {{"misery_electricHandsaw", 1, 0}, {"misery_woodenlog", 1, 1}}; // Required items for recipe ["Item", count, removeOnCraft]
