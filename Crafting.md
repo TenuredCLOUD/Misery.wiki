@@ -1,6 +1,6 @@
 # Crafting Framework
 
-The Crafting framework can be enabled by utilizing the `cfgMisery_CraftingData` missionConfig class. 
+The Crafting framework can be enabled by utilizing the `CfgMisery_CraftingData` missionConfig class. 
 
 ## Exclusions / Requirements
 
