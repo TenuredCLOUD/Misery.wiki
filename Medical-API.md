@@ -10,26 +10,26 @@ This page details the configuration values, dosage limitations, and cardiovascul
 
 ## Medication Overview 
 
-| Medication | Dose | Max Dose | Pain Reduce | Time in System | Peak Time | Viscosity | HR Adjust (Low / Norm / High) | Effects | 
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `thrombomodulin` | 1 | 10 | 0 | 900s | 60s | -10 | +2-5 / +3-6 / +4-7 | Radiation Treatment (High), Metabolic increase (High), Pain Increase (Low)|
-| `thrombomodulin_Stimpack` | 4 | 10 | 0 | 1800s | 60s | -10 | +2-5 / +3-6 / +4-7 | Radiation Treatment (Very High), Metabolic increase (High), Pain Increase (High) |
-| `cocaine` | 1 | 2 | 0.5 | 900s | 60s | 0 | +5-15 / +10-20 / +15-30 | Stimulant (High), Narcotic (High), Metabolic decrease (High), Pain reduction (High)|
-| `antibiotic` | 1 | 4 | 0 | 900s | 120s | 0 | +1-2 / +2-3 / +3-4 | Treats infection (High) |
-| `antidote` | 1 | 4 | 0 | 900s | 60s | -10 | -1-2 / -3-5 / -4-7 | Treats toxicity (High) |
-| `antiparasitic` | 1 | 4 | 0 | 900s | 120s | 0 | +1-2 / +2-3 / +3-4 | Treats parasites (High) |
-| `caffetin` | 1 | 8 | 0.2 | 900s | 120s | 0 | +2-5 / +3-6 / +4-8 | Treats infection (Low), Pain reduction (Low) |
-| `caffeine` | 1 | 20 | 0 | 900s | 120s | 0 | +2-5 / +4-8 / +6-10 | Stimulant (Low) |
-| `charcoalTablets` | 1 | 20 | 0 | 450s | 120s | 0 | +1-2 / +2-2 / +3-3 | Treats toxicity (low) |
-| `clozapine` | 1 | 2 | 0 | 1200s | 60s | 0 | -2-4 / -4-8 / -6-10 | Treats Psychosis (High) |
-| `clozapineBox` | 1 | 4 | 0 | 600s | 120s | 0 | -1-2 / -3-5 / -4-7 | Treats Psychosis (Low) | 
-| `deconKit` | 1 | 100 | 0 | 400s | 120s | 0 | 0 / 0 / 0 | Radiation protection (Low) |
-| `electrolyte` | 1 | 8 | 0 | 400s | 60s | +10 | +1-2 / +2-3 / +3-4 | Hydration (High) |
-| `glucose` | 1 | 8 | 0 | 400s | 60s | -10 | +2-4 / +3-5 / +4-6 | Nutrition (High) |
-| `painkillers` | 1 | 4 | 0.35 | 500s | 120s | 0 | -1-2 / -2-3 / -3-4 | Pain reduction (Medium) |
-| `potassiumIodate` | 1 | 4 | 0 | 500s | 120s | 0 | +1-2 / +2-3 / +3-4 | Radiation Protection (Medium) |
-| `randomMedication` | 1 | 1 | -2.0 | 900s | 120s | 0 | -5-10 / -6-12 / -7-14 | Narcotic (High), Metabolic increase (High), Toxicity (High) 
-| `sleepingPills` | 1 | 2 | 0 | 500s | 120s | 0 | -1-2 / -2-3 / -3-4 | Sedative (High) |
+| Medication | Dose | Max Dose | Pain Reduce | Time in System | Peak Time | Viscosity | HR Adjust (Low / Norm / High) | Effects | Administration | 
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `thrombomodulin` | 1 | 10 | 0 | 900s | 60s | -10 | +2-5 / +3-6 / +4-7 | Radiation Treatment (High), Metabolic increase (High), Pain Increase (Low)| Injected |
+| `thrombomodulin_Stimpack` | 4 | 10 | 0 | 1800s | 60s | -10 | +2-5 / +3-6 / +4-7 | Radiation Treatment (Very High), Metabolic increase (High), Pain Increase (High) | Injected |
+| `cocaine` | 1 | 2 | 0.5 | 900s | 60s | 0 | +5-15 / +10-20 / +15-30 | Stimulant (High), Narcotic (High), Metabolic decrease (High), Pain reduction (High)| Intranasal |
+| `antibiotic` | 1 | 4 | 0 | 900s | 120s | 0 | +1-2 / +2-3 / +3-4 | Treats infection (High) | Ingested |
+| `antidote` | 1 | 4 | 0 | 900s | 60s | -10 | -1-2 / -3-5 / -4-7 | Treats toxicity (High) | Injected |
+| `antiparasitic` | 1 | 4 | 0 | 900s | 120s | 0 | +1-2 / +2-3 / +3-4 | Treats parasites (High) | Ingested |
+| `caffetin` | 1 | 8 | 0.2 | 900s | 120s | 0 | +2-5 / +3-6 / +4-8 | Treats infection (Low), Pain reduction (Low) | Ingested |
+| `caffeine` | 1 | 20 | 0 | 900s | 120s | 0 | +2-5 / +4-8 / +6-10 | Stimulant (Low) | Ingested |
+| `charcoalTablets` | 1 | 20 | 0 | 450s | 120s | 0 | +1-2 / +2-2 / +3-3 | Treats toxicity (low) | Ingested |
+| `clozapine` | 1 | 2 | 0 | 1200s | 60s | 0 | -2-4 / -4-8 / -6-10 | Treats Psychosis (High) | Injected |
+| `clozapineBox` | 1 | 4 | 0 | 600s | 120s | 0 | -1-2 / -3-5 / -4-7 | Treats Psychosis (Low) | Ingested |
+| `deconKit` | 1 | 100 | 0 | 400s | 120s | 0 | 0 / 0 / 0 | Radiation protection (Low) | Topical application |
+| `electrolyte` | 1 | 8 | 0 | 400s | 60s | +10 | +1-2 / +2-3 / +3-4 | Hydration (High) | Injected |
+| `glucose` | 1 | 8 | 0 | 400s | 60s | -10 | +2-4 / +3-5 / +4-6 | Nutrition (High) | Injected |
+| `painkillers` | 1 | 4 | 0.35 | 500s | 120s | 0 | -1-2 / -2-3 / -3-4 | Pain reduction (Medium) | Ingested |
+| `potassiumIodate` | 1 | 4 | 0 | 500s | 120s | 0 | +1-2 / +2-3 / +3-4 | Radiation Protection (Medium) | Ingested |
+| `randomMedication` | 1 | 1 | -2.0 | 900s | 120s | 0 | -5-10 / -6-12 / -7-14 | Narcotic (High), Metabolic increase (High), Toxicity (High) | Ingested |
+| `sleepingPills` | 1 | 2 | 0 | 500s | 120s | 0 | -1-2 / -2-3 / -3-4 | Sedative (High) | Ingested |
 
 ---
 
