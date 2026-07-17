@@ -1,6 +1,6 @@
 # Crafting Framework
 
-The Crafting framework can be enabled by utilizing the `cfgMisery_CraftingData` missionConfig class. It is recommended for scenario read-ability to build a separate `.hpp` file that is included into the scenario's `description.ext` separately to keep builds clean.
+The Crafting framework can be enabled by utilizing the `cfgMisery_CraftingData` missionConfig class. 
 
 ## Exclusions / Requirements
 
