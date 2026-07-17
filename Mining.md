@@ -4,7 +4,7 @@ Mining can be enabled by utilizing the `CfgMisery_MiningData` missionConfig clas
 
 ## Exclusions / Requirements
 
-Each data entry is configured like so:
+Each data entry is configured to handle ore vvein depletion chances, drops, and audio:
 
 * `miningTime`: Time to mine ore
 * `audio`: sound to play while mining ore
