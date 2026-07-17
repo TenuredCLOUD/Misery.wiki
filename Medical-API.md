@@ -1,4 +1,4 @@
-# Medical API
+# Medical 
 
 Misery uses the ACE medical API for treatment of a variety of ailments, there is no need to add interactions for medications within Misery since they are already setup within ACE.
 
