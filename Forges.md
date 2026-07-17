@@ -2,6 +2,10 @@
 
 The Forge framework can be enabled by utilizing the `CfgMisery_ForgeData` missionConfig class.
 
+## Important
+
+In order to use a Forge for crafting, it needs fuel to process items, the fuel needed for forges is coal 
+
 ## Exclusions / Requirements
 
 Each recipe in the configuration supports two distinct parameters:
