@@ -4,7 +4,7 @@ Mining can be enabled by utilizing the `CfgMisery_MiningData` missionConfig clas
 
 ## Exclusions / Requirements
 
-Each recipe in the configuration supports several distinct parameters to control item consumption, build times, custom functions, and XP rewards:
+Each data entry is configured like so:
 
 * `miningTime`: Time to mine ore
 * `audio`: sound to play while mining ore
