@@ -12,8 +12,8 @@ This page details the configuration values, dosage limitations, and cardiovascul
 
 | Medication | Dose | Max Dose | Pain Reduce | Time in System | Peak Time | Viscosity | HR Adjust (Low / Norm / High) | Effects | 
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `thrombomodulin` | 1 | 10 | 0 | 900s | 60s | -10 | +2-5 / +3-6 / +4-7 | Radiation Treatment (High), Metabolic increase (High)|
-| `thrombomodulin_Stimpack` | 4 | 10 | 0 | 1800s | 60s | -10 | +2-5 / +3-6 / +4-7 | Radiation Treatment (Very High), Metabolic increase (High) |
+| `thrombomodulin` | 1 | 10 | 0 | 900s | 60s | -10 | +2-5 / +3-6 / +4-7 | Radiation Treatment (High), Metabolic increase (High), Pain Increase (Low)|
+| `thrombomodulin_Stimpack` | 4 | 10 | 0 | 1800s | 60s | -10 | +2-5 / +3-6 / +4-7 | Radiation Treatment (Very High), Metabolic increase (High), Pain Increase (High) |
 | `cocaine` | 1 | 2 | 0.5 | 900s | 60s | 0 | +5-15 / +10-20 / +15-30 | Stimulant (High), Narcotic (High), Metabolic decrease (High), Pain reduction (High)|
 | `antibiotic` | 1 | 4 | 0 | 900s | 120s | 0 | +1-2 / +2-3 / +3-4 | Treats infection (High) |
 | `antidote` | 1 | 4 | 0 | 900s | 60s | -10 | -1-2 / -3-5 / -4-7 | Treats toxicity (High) |
