@@ -6,6 +6,10 @@ Keep in mind, this data table is _Entirely_ optional, Misery builds vehicle data
 
 This data is also directly used in the `maintenance` component
 
+## IMPORTANT
+
+If you're wanting to utilize Misery's maintenance framework you MUST disable ACE repair, if not you cannot access any of the sub systems (refuel, rearm, repairs, etc...)
+
 ## Data Entries
 
 Each vehicle in the configuration supports several distinct parameters to control different vehicle stats:
