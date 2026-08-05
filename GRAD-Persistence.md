@@ -8,6 +8,8 @@ For more information regarding GRAD persistence, you can checkout McDiod's wiki 
 
 ## Functions for server admins:
 
+These must be run on the server
+
 ```sqf
 // Save world state (for use with persistence settings)
 [1] call misery_persistence_fnc_handleGrad 
