@@ -6,6 +6,16 @@ For more information regarding GRAD persistence, you can checkout McDiod's wiki 
 
 ---
 
+## Function for server admins:
+
+```sqf
+// Save world state (for use with persistence settings)
+[1] call misery_persistence_fnc_handleGrad 
+
+// Wipe world state
+[0] call misery_persistence_fnc_handleGrad
+```
+
 ## Persistent Variables:
 
 These Variables are needed to track multiple frameworks for Misery.
