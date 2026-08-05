@@ -6,7 +6,7 @@ For more information regarding GRAD persistence, you can checkout McDiod's wiki 
 
 ---
 
-## Function for server admins:
+## Functions for server admins:
 
 ```sqf
 // Save world state (for use with persistence settings)
