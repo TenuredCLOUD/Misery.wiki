@@ -4,6 +4,10 @@ Gear Attributes & stats can be tweaked by utilizing the `CfgMisery_GearData` mis
 
 The tweaks made can directly effect protection values was well as insulation factors, these tweaks are optional unless adding a compat to Misery for more clothing / equipment available to players, you can add more protective gear or tweak existing gear.
 
+As of version `2.0.5`, Misery now uses ACE hearing as the hearing protection factor for gear, you can read more on the hearing protection framework here:
+
+[ACE hearing framework](https://ace3.acemod.org/wiki/framework/hearing-framework) 
+
 ## Attributes
 
 Each class in the configuration supports several parameters to control it's protection & insulation stats:
