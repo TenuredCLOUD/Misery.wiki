@@ -14,7 +14,6 @@ Each class in the configuration supports several parameters to control it's prot
 * `misery_protection_skinProtection`: Percentage of skin protection the class offers `0 - 1`
 * `misery_protection_respiratoryProtection`: Percentage of respirator protection the class offers `0 - 1`
 * `misery_protection_eyeProtection`: Percentage of eye protection the class offers `0 - 1` 
-* `misery_protection_hearingProtection`: Percentage of hearing protection the class offers `0 - 1`
 
 ---
 
@@ -36,7 +35,6 @@ class CfgMisery_GearData {
             misery_protection_skinProtection = 0.25;
             misery_protection_respiratoryProtection = 1;
             misery_protection_eyeProtection = 1;
-            misery_protection_hearingProtection = 0;
         };
     };
 };
