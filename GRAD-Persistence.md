@@ -1,4 +1,4 @@
-Misery has built in compatibility with GRAD persistence. 
+As of `v2.0.6` Misery requires GRAD persistence for saving & loading of session data as well as character data.
 
 For more information regarding GRAD persistence, you can checkout McDiod's wiki for it here:
 
@@ -17,7 +17,7 @@ These must be run on the server
 // Wipe world state
 [0] call misery_persistence_fnc_handleGrad
 
-// Wipe client (requires clients UID)
+// Wipe client (requires clients UID) it is also recommended to immediately kick them to make sure another save doesn't occur when they leave
 [_uid] call misery_persistence_fnc_deleteClient
 ```
 
@@ -111,4 +111,106 @@ class customVariables {
             varNamespace = "mission";
             public = 1;
         };
-	};
+
+        class moneyCacheStates {
+            varName = "misery_currency_cacheFunds";
+            varNamespace = "static";
+            public = 1;
+        };
+
+        class hunger {
+            varName = "misery_survival_hunger";
+            varNamespace = "player";
+            public = 0;
+        };
+
+        class thirst {
+            varName = "misery_survival_thirst";
+            varNamespace = "player";
+            public = 0;
+        };
+
+        class energy {
+            varName = "misery_survival_energyDeficit";
+            varNamespace = "player";
+            public = 0;
+        };
+
+        class thermalIndex {
+            varName = "misery_temperature_thermalIndex";
+            varNamespace = "player";
+            public = 0;
+        };
+
+        class exposure {
+            varName = "misery_temperature_exposure";
+            varNamespace = "player";
+            public = 0;
+        };
+
+        class wetness {
+            varName = "misery_temperature_wetness";
+            varNamespace = "player";
+            public = 0;
+        };
+
+        class radiation {
+            varName = "misery_survival_radiation";
+            varNamespace = "player";
+            public = 0;
+        };
+
+        class infection {
+            varName = "misery_survival_infection";
+            varNamespace = "player";
+            public = 0;
+        };
+
+        class parasites {
+            varName = "misery_survival_parasites";
+            varNamespace = "player";
+            public = 0;
+        };
+
+        class toxicity {
+            varName = "misery_survival_toxicity";
+            varNamespace = "player";
+            public = 0;
+        };
+
+        class psychosis {
+            varName = "misery_psychosis_state";
+            varNamespace = "player";
+            public = 0;
+        };
+
+        class buffs {
+            varName = "misery_vitals_buffs";
+            varNamespace = "player";
+            public = 0;
+        };
+
+        class ailments {
+            varName = "misery_vitals_ailments";
+            varNamespace = "player";
+            public = 0;
+        };
+
+        class funds {
+            varName = "misery_currency_funds";
+            varNamespace = "player";
+            public = 0;
+        };
+
+        class hasEHP {
+            varName = "ace_hasEHP";
+            varNamespace = "player";
+            public = 0;
+        };
+
+        class hasEarPlugsIn {
+            varName = "ace_hasEarPlugsIn";
+            varNamespace = "player";
+            public = 0;
+        };
+    };
