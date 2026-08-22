@@ -5,6 +5,7 @@ Misery adds a plethora of items to use in your scenarios. You can utilize the li
 ## Items:
 
 ```sqf
+"misery_money_case"
 "misery_18vBattery"
 "misery_9vBattery"
 "misery_amethyst"
