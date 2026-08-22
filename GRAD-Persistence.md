@@ -16,6 +16,9 @@ These must be run on the server
 
 // Wipe world state
 [0] call misery_persistence_fnc_handleGrad
+
+// Wipe client (requires clients UID)
+[_uid] call misery_persistence_fnc_deleteClient
 ```
 
 ## Persistent Variables:
