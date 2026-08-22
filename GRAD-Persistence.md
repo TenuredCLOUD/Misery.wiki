@@ -1,4 +1,4 @@
-As of `v2.0.6` Misery requires GRAD persistence for saving & loading of session data as well as character data.
+As of version `2.0.6` Misery requires GRAD persistence for saving & loading of session data as well as character data.
 
 For more information regarding GRAD persistence, you can checkout McDiod's wiki for it here:
 
