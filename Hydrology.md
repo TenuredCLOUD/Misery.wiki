@@ -4,6 +4,10 @@ Hydrology can be enabled by utilizing the `CfgMisery_HydrologyData` missionConfi
 
 This data table allows wells, and water sources to be collected from. This **DOES NOT** include open water sources, like lakes, ponds, etc... Misery does not offer taking water from open water sources since it is very hard to distinguish from salt / fresh water sources.
 
+## IMPORTANT:
+
+Each entry is separated by **MODEL TYPE** Not classes, each entry into the data set is the model name without the `.p3d` extension, Misery automatically handles the model extension once the data is parsed.
+
 ## Exclusions / Requirements
 
 Each recipe in the configuration supports four parameters:
