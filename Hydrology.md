@@ -10,7 +10,7 @@ Each entry is separated by **MODEL TYPE** Not classes, each entry into the data 
 
 ## Exclusions / Requirements
 
-Each recipe in the configuration supports four parameters:
+Each entry in the configuration supports the following parameters:
 * `source`: The source to fill from (uses **model** name rather than class!)
 * `capacity`: The sources water capacity in liters 
     * `requiredItem`: The item required for filling
