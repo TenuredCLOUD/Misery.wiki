@@ -14,7 +14,7 @@ Each class in the configuration supports several parameters to control it's prot
 
 * `insulation`: The insulation factor of the clothing / equipment (higher values offer better protection from cold, but also make you overheat faster)
 * `misery_protection_gasmask`: Is item a gasmask `0` No `1` Yes
-* `misery_protection_scba`: Is item an SCBA `0` No, `1` Yes
+* `misery_protection_scba`: Is item an SCBA `0` No `1` Yes
 * `misery_protection_skinProtection`: Percentage of skin protection the class offers `0 - 1`
 * `misery_protection_respiratoryProtection`: Percentage of respirator protection the class offers `0 - 1`
 * `misery_protection_eyeProtection`: Percentage of eye protection the class offers `0 - 1` 
