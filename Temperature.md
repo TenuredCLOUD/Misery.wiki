@@ -1,6 +1,6 @@
 # Temperature Framework
 
-Temperature is handled through the ACE weather API, in order to enable temperature simulation you must have the temperature framework enabled, as well as ACE weather enabled.
+Temperature is handled through the ACE weather API.
 
 Clothing is directly effected by this framework and can be adjusted via `CfgMisery_GearData` you can find more information here:
 
