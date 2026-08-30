@@ -118,6 +118,12 @@ class customVariables {
             public = 1;
         };
 
+        class gearCacheStates {
+            varName = "misery_gear_cache_data";
+            varNamespace = "static";
+            public = 1;
+        };
+
         class hunger {
             varName = "misery_survival_hunger";
             varNamespace = "player";
