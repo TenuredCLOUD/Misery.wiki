@@ -24,4 +24,4 @@ Or if you're wanting to simply unhide all actions that are hidden:
 hideActions ["UnhideAllButSelected", []]; //unhide all hidden actions
 ```
 
-Note: Misery re-disables all vanilla scroll interactions on player respawn. If you want custom actions to persist, you must also execute within a respawn event script or event handler.
+> Note: Misery re-disables all vanilla scroll interactions on player respawn. If you want custom actions to persist, you must also execute within a respawn event script or event handler.
