@@ -35,5 +35,5 @@ Misery is compatible with a variety of mods. Below is the official list of built
 ---
 
 ### GRAD Fortifications (McDiod)
-* **Item Swapping:** Automatically converts Ravage placements to GRAD fortification items
+* **Item Swapping:** Optionally converts Ravage placements to GRAD fortification items
 > **Note:** This framework replaced the original custom furniture concept, Once ACE became a hard requirement, development shifted to GRAD to ensure a rock solid foundation
