@@ -6,7 +6,7 @@ The Anvil framework can be enabled by utilizing the `CfgMisery_AnvilData` missio
 
 In order to use an anvil for crafting, you need to be near a forge that has fuel
 
-When using an anvil with a hammer from IMS make sure you have it equipped! 
+> Note: When using an anvil with a hammer from IMS make sure you have it equipped! 
 
 ## Exclusions / Requirements
 
