@@ -2,7 +2,7 @@
 
 The Crafting framework can be enabled by utilizing the `CfgMisery_CraftingData` missionConfig class. 
 
-**NOTE:** When crafting a recipe make sure all required items are _**inside**_ your inventory, even if you require a hammer from IMS or similar the recipe's items must be present in your inventory to craft! 
+> Note: When crafting a recipe make sure all required items are _**inside**_ your inventory, even if you require a hammer from IMS or similar the recipe's items must be present in your inventory to craft! 
 
 ## Exclusions / Requirements
 
