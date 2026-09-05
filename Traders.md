@@ -17,7 +17,7 @@ Traders :
     * `maxCostFactor`: When stock is low, coefficient of initial cost to reflect it's price point
     * `action`: code to execute on client once purchase is made
 
-
+> Note: Selling items does **NOT** run any `action` code, selling is limited to what is inside your inventory, if an item does not fit in your inventory, or isn't defined you cannot sell it.
 ---
 
 ## Example:
