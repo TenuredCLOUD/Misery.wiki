@@ -1,4 +1,4 @@
-As of version `2.0.7` all scroll interactions are disabled _(hidden)_ by default.
+As of version `2.0.7` all scroll interactions are disabled _(hidden)_ by default. This makes handling vanilla action restrictions and such much easier vs hard coding their removal which was done in prior versions.
 
 It is recommended to utilize ACE3's building interactions to maintain support for opening/closing doors and climbing ladders.
 
