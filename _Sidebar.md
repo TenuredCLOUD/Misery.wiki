@@ -18,6 +18,7 @@ Misery
 * [[Loot (Ground Loot)]]
 * [[Loot (Searchable)]]
 * [[Medical API]]
+* [[Treatment (Doctors)]]
 * [[Mining]]
 * [[POI]]
 * [[Radiation]]
