@@ -38,12 +38,12 @@ Mixing the following within a patient's system will trigger adverse reactions:
   * Incompatible with: `Epinephrine`, `Adenosine`
 * **`cocaine`**
   * Incompatible with: `Morphine`
-* **`caffetin`**
+* **`painkillersCaffeine`**
   * Incompatible with: `cocaine`
 * **`caffeine`**
   * Incompatible with: `cocaine`
-* **`clozapine` / `clozapineBox`**
-  * Incompatible with: `Morphine`, `glucose`, `electrolyte`, `Epinephrine`, `cocaine`
+* **`haloperidol` / `clozapineBox`**
+  * Incompatible with: `Morphine`, `Epinephrine`, `cocaine`
 * **`randomMedication`**
   * Incompatible with: `cocaine`
 
